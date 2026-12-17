@@ -1,396 +1,63 @@
-<!--
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                                                                              ║
-║  ███╗   ███╗ █████╗ ██╗  ██╗███████╗███████╗ ██████╗  ██████╗ ███████╗    ║
-║  ████╗ ████║██╔══██╗██║  ██║██╔════╝██╔════╝██╔═══██╗██╔═══██╗╚══███╔╝    ║
-║  ██╔████╔██║███████║███████║█████╗  █████╗  ██║   ██║██║   ██║  ███╔╝     ║
-║  ██║╚██╔╝██║██╔══██║██╔══██║██╔══╝  ██╔══╝  ██║   ██║██║   ██║ ███╔╝      ║
-║  ██║ ╚═╝ ██║██║  ██║██║  ██║███████╗██║     ╚██████╔╝╚██████╔╝███████╗    ║
-║  ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝      ╚═════╝  ╚═════╝ ╚══════╝    ║
-║                                                                              ║
-║           🚀 AI/ML ENTHUSIAST • STUDENT DEVELOPER • BUILDER 🚀              ║
-║                                                                              ║
-╚══════════════════════════════════════════════════════════════════════════════╝
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9,4F46E5,7C3AED,A78BFA&height=200&section=header&text=Mahefooz&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Enthusiast%20%7C%20Student%20Developer%20%7C%20Builder&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://raw.githubusercontent.com/skmahefooz/skmahefooz.github.io/main/dp.png" alt="Sk Mahefooz" width="140" />
 
-<br/>
+# Sk Mahefooz
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+There!+I'm+Mahefooz+👋;AI+%2F+ML+Engineer+in+Making+🤖;Full+Stack+Developer+🌐;Open+Source+Enthusiast+🔥;Building+the+Future+One+Commit+at+a+Time+🚀" alt="Typing SVG" />
-</a>
+**Student Developer · Browser Games & Web Applications · AI/ML Learner**
 
-<br/><br/>
+Hyderabad, Telangana, India
 
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://komarev.com/ghpvc/?username=mahefoozgamer&label=Profile%20Views&color=6D28D9&style=flat-square&base=100" alt="Profile Views"/>
-</a>
-&nbsp;
-<a href="https://github.com/mahefoozgamer?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmahefoozgamer&query=%24.public_repos&suffix=%2B&label=Repositories&style=flat-square&color=A78BFA&labelColor=1a1b26" alt="Repositories"/>
-</a>
-&nbsp;
-<a href="https://github.com/mahefoozgamer?tab=followers">
-  <img src="https://img.shields.io/github/followers/mahefoozgamer?label=Followers&style=flat-square&color=4F46E5&labelColor=1a1b26" alt="Followers"/>
-</a>
-&nbsp;
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://img.shields.io/github/stars/mahefoozgamer?label=Stars&style=flat-square&color=7C3AED&labelColor=1a1b26" alt="Stars"/>
-</a>
-
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-## 👤 About Me
-
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-### 🎯 Who I Am
-
-```yaml
-name: Mahefooz
-username: mahefoozgamer
-located_in: Khammam, Telangana, India 🇮🇳
-domain: mahefooz.is-a.dev
-email: mahefoozgamer@gmail.com
-current_status: CS Student & Aspiring AI Engineer
-
-areas_of_interest:
-  - 🤖 Artificial Intelligence & ML
-  - 🐍 Python Development
-  - 🌐 Full Stack Web Development
-  - 🧠 Deep Learning & NLP
-  - 📊 Data Science
-
-currently_building:
-  - Personal Portfolio Website
-  - AI/ML Learning Projects
-  - Open Source Contributions
-
-life_philosophy: "Start small. Think big. Ship daily."
-```
-
-</td>
-<td width="45%" valign="top">
-
-### 🚀 Current Focus
-
-- 🔬 **Learning** Machine Learning fundamentals
-- 🤖 **Exploring** LLMs & transformer models
-- 🌟 **Contributing** to open source projects
-- 🌐 **Building** full-stack web projects
-- 📚 **Mastering** Python & data science
-- 🏆 **Competing** in hackathons
-
-<br/>
-
-### 💡 Quick Facts
-
-- 🎓 Computer Science student
-- 🔥 Passionate about AI automation
-- 🌱 Always learning, always building
-- ☕ Fueled by curiosity & code
-- 🌐 Own domain: `mahefooz.is-a.dev`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-**Open To:**
-`Internships` &nbsp;·&nbsp; `Open Source Collaboration` &nbsp;·&nbsp; `AI/ML Projects` &nbsp;·&nbsp; `Hackathons` &nbsp;·&nbsp; `Research Opportunities`
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=mahefoozgamer&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" width="100%"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-mahefooz.is--a.dev-0d1117?style=flat-square)](https://mahefooz.is-a.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sk--mahefooz-0d1117?style=flat-square&logo=linkedin)](https://linkedin.com/in/sk-mahefooz)
+[![Email](https://img.shields.io/badge/Email-mahefoozgamer%40gmail.com-0d1117?style=flat-square&logo=gmail)](mailto:mahefoozgamer@gmail.com)
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## About Me
 
-<div align="center">
+I'm Sk Mahefooz, a Computer Science student and developer based in Hyderabad. I build real-time browser games and web applications, and I'm learning AI/ML — from machine learning fundamentals to LLM applications. I like shipping real projects, learning in public, and improving them one commit at a time.
 
-<a href="https://github.com/mahefoozgamer">
-  <img height="195em" src="https://github-readme-stats.vercel.app/api?username=mahefoozgamer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=7C3AED&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-</a>
-&nbsp;
-<a href="https://github.com/mahefoozgamer">
-  <img height="195em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahefoozgamer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9&langs_count=6" alt="Top Languages"/>
-</a>
+- **Currently building:** CountryWar.io and my personal portfolio
+- **Currently learning:** Machine Learning, Deep Learning, and LLM applications
+- **Open to:** Internships, open-source collaboration, hackathons, and AI/ML or web projects
 
-<br/><br/>
+## Featured Projects
 
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mahefoozgamer&theme=tokyonight&hide_border=true&background=0d1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=c9d1d9&dates=6b7280" width="60%" alt="GitHub Streak"/>
-</a>
+### [CountryWar.io](https://github.com/skmahefooz/countrywar)
+A real-time multiplayer territory game in the browser. Conquer the world solo against bots or in private rooms with up to 20 players — no install needed.
+`HTML` `CSS` `JavaScript` `Canvas` · [Play it live](https://skmahefooz.github.io/countrywar/)
 
-<br/><br/>
+### [Personal Portfolio](https://github.com/skmahefooz/skmahefooz.github.io)
+My portfolio website showcasing projects, skills, and live GitHub stats, hosted on GitHub Pages with a custom domain.
+`HTML` `CSS` `JavaScript` · [mahefooz.is-a.dev](https://mahefooz.is-a.dev)
 
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mahefoozgamer&bg_color=0d1117&color=A78BFA&line=7C3AED&point=c9d1d9&area=true&area_color=4F46E5&hide_border=true&custom_title=📈%20Contribution%20Activity" width="95%" alt="Activity Graph"/>
-</a>
+### [Ignite Vision](https://github.com/skmahefooz/ignite-vision)
+A camera-alert system with a FastAPI backend for cameras, contacts, and alerts, with email/SMS/voice-call notifications and a single-page dashboard.
+`Python` `FastAPI` `HTML`
 
-<br/><br/>
+### [mahefooz.is-a.dev](https://github.com/is-a-dev/register)
+Registered my custom developer domain through an open-source pull request to the is-a-dev register — my first open-source contribution.
+`JSON` `DNS` `GitHub Actions`
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mahefoozgamer&theme=tokyonight" width="95%" alt="Profile Details"/>
+## Tech Stack
 
-</div>
+**Languages:** Python · C · JavaScript · HTML · CSS
+**Frameworks & Tools:** Node.js · FastAPI · Git · GitHub
+**Databases & Services:** MySQL · Firebase
 
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake.svg"/>
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mahefoozgamer/mahefoozgamer/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
-
-<sub>🐍 Watch the snake eat my contributions!</sub>
-
-</div>
-
----
-
-## ⚡ Tech Stack
-
-<div align="center">
-
-#### 💻 Languages
 <p>
-  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript"/></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++"/></a>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="https://skillicons.dev/icons?i=c&theme=dark" alt="C"/></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash"/></a>
+<img src="https://skillicons.dev/icons?i=python,c,js,html,css,nodejs,fastapi,mysql,firebase,git,github&theme=dark&perline=11" alt="Tech stack" />
 </p>
 
-#### 🤖 AI & Machine Learning
-<p>
-  <a href="https://pytorch.org/"><img src="https://skillicons.dev/icons?i=pytorch&theme=dark" alt="PyTorch"/></a>
-  <a href="https://www.tensorflow.org/"><img src="https://skillicons.dev/icons?i=tensorflow&theme=dark" alt="TensorFlow"/></a>
-  <a href="https://opencv.org/"><img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV"/></a>
-  <a href="https://scikit-learn.org/"><img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn"/></a>
-</p>
-
-#### 🌐 Web Development
-<p>
-  <a href="https://reactjs.org/"><img src="https://skillicons.dev/icons?i=react&theme=dark" alt="React"/></a>
-  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" alt="Next.js"/></a>
-  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" alt="Node.js"/></a>
-  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask&theme=dark" alt="Flask"/></a>
-  <a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" alt="Tailwind CSS"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML5"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS3"/></a>
-</p>
-
-#### 🗄️ Databases
-<p>
-  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB"/></a>
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL"/></a>
-  <a href="https://firebase.google.com/"><img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Firebase"/></a>
-  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite"/></a>
-</p>
-
-#### 🔧 Tools & Platforms
-<p>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git"/></a>
-  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/></a>
-  <a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux"/></a>
-  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" alt="VS Code"/></a>
-  <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel"/></a>
-  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma"/></a>
-</p>
-
-</div>
-
----
-
-## 🧠 AI / ML Expertise
+## GitHub Stats
 
 <div align="center">
 
-| Domain | Proficiency | Details |
-|:--|:--:|:--|
-| **Machine Learning** | ████████░░░░ `Learning` | Supervised & Unsupervised — Scikit-learn, regression, classification |
-| **Deep Learning** | ███████░░░░░ `Learning` | Neural networks, CNNs, PyTorch fundamentals |
-| **Natural Language Processing** | ██████░░░░░░ `Exploring` | Tokenization, text classification, embeddings |
-| **Computer Vision** | ██████░░░░░░ `Exploring` | OpenCV, image processing, object detection basics |
-| **Data Analysis** | ████████░░░░ `Intermediate` | NumPy, Pandas, Matplotlib, data cleaning & EDA |
-| **LLM Applications** | █████░░░░░░░ `Exploring` | Prompt engineering, API integration, RAG concepts |
-
-</div>
-
----
-
-## 🔥 Currently Building & Learning
-
-<div align="center">
-
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://img.shields.io/badge/🤖_AI_&_ML-Fundamentals_&_Projects-6D28D9?style=for-the-badge&labelColor=1a1b26"/>
-</a>
-&nbsp;
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://img.shields.io/badge/🧠_LLMs-Prompt_Engineering_&_APIs-4F46E5?style=for-the-badge&labelColor=1a1b26"/>
-</a>
-&nbsp;
-<a href="https://mahefooz.is-a.dev">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-mahefooz.is--a.dev-7C3AED?style=for-the-badge&labelColor=1a1b26"/>
-</a>
-
-</div>
-
----
-
-## ⭐ Featured Projects
-
-<details>
-<summary><b>⬡ &nbsp; mahefoozgamer.github.io — Personal Portfolio</b></summary>
-
-<br/>
-
-A personal portfolio website built to showcase projects, skills, and developer journey. Fully responsive, fast-loading, and live on GitHub Pages with a custom `.is-a.dev` domain.
-
-| Attribute | Details |
-|:--|:--|
-| **Stack** | HTML · CSS · JavaScript |
-| **Hosting** | GitHub Pages |
-| **Domain** | mahefooz.is-a.dev |
-| **Features** | Responsive design · Project showcase · Contact section |
-| **Impact** | Personal brand & online developer presence |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-6D28D9?style=flat-square&logo=github&logoColor=white)](https://github.com/mahefoozgamer/mahefoozgamer.github.io) |
-
-My foundation project — built from scratch and continuously upgraded as I learn new technologies. First step into web development and open source.
-
-<br/>
-</details>
-
-<details>
-<summary><b>⬡ &nbsp; mahefooz.is-a.dev — Custom Dev Domain via Open Source</b></summary>
-
-<br/>
-
-Registered a custom `.is-a.dev` developer subdomain by submitting a pull request to the `is-a-dev/register` open source project — my very first open source contribution on GitHub.
-
-| Attribute | Details |
-|:--|:--|
-| **Stack** | JSON · DNS · GitHub Actions |
-| **Registry** | is-a-dev/register (Open Source) |
-| **Domain** | mahefooz.is-a.dev |
-| **Type** | First Open Source Pull Request ✅ |
-| **Impact** | Custom professional dev identity established |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20PR-4F46E5?style=flat-square&logo=github&logoColor=white)](https://github.com/is-a-dev/register) |
-
-Proud first open source milestone — proving that every contribution counts, no matter how small.
-
-<br/>
-</details>
-
----
-
-## 🏅 Achievements
-
-<div align="center">
-
-| Recognition | Details |
-|:--|:--|
-| 🌐 **Custom Dev Domain** | `mahefooz.is-a.dev` — registered via open source PR to is-a-dev/register |
-| 🔀 **First Pull Request** | Successfully merged PR to `is-a-dev/register` — first open source contribution |
-| 🏗️ **First Repository** | `mahefoozgamer.github.io` — personal portfolio live on the web |
-| 🚀 **GitHub Profile Live** | Professional GitHub presence established from scratch |
-| 📚 **AI/ML Journey** | Actively learning ML, Deep Learning & Data Science fundamentals |
-| 🎓 **CS Student** | Pursuing Computer Science with focus on AI/ML engineering |
-
-</div>
-
----
-
-## `$ focus --current`
-
-```yaml
-current_focus:
-  learning:
-    - "Machine Learning — supervised, unsupervised, model evaluation"
-    - "Deep Learning with PyTorch — CNNs, RNNs, attention mechanisms"
-    - "Full Stack Web — React + Node.js + MongoDB stack"
-
-  building:
-    - "Portfolio website — mahefooz.is-a.dev"
-    - "AI/ML mini projects for hands-on skill building"
-    - "More open source contributions"
-
-  exploring:
-    - "Large Language Models and prompt engineering"
-    - "Computer Vision with OpenCV and YOLO"
-    - "Data Science and visualization with Python"
-
-  open_to:
-    - "Summer internships — AI/ML or Full Stack"
-    - "Open source collaboration"
-    - "Hackathon teams"
-    - "Research assistant roles"
-    - "Mentorship & peer learning"
-```
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/mahefoozgamer" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26" alt="GitHub"/>
-</a>
-&nbsp;
-<a href="https://linkedin.com/in/mahefoozgamer" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="mailto:mahefoozgamer@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b26" alt="Email"/>
-</a>
-&nbsp;
-<a href="https://mahefooz.is-a.dev" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1a1b26" alt="Portfolio"/>
-</a>
-
-</div>
-
----
-
-## 💭 Dev Quote
-
-<div align="center">
-
-<a href="https://github.com/mahefoozgamer">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" width="60%"/>
-</a>
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=skmahefooz&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skmahefooz&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Top languages" />
 
 </div>
 
@@ -398,10 +65,6 @@ current_focus:
 
 <div align="center">
 
-*"Every expert was once a beginner. Every pro was once an amateur. The journey of a thousand commits begins with a single push."*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6D28D9,4F46E5,7C3AED,A78BFA&height=120&section=footer&animation=fadeIn" width="100%"/>
+*Start small. Think big. Ship daily.*
 
 </div>
